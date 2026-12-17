@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://kmcnulty02.github.io/wtvr/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-16T11:30:16.326Z</updated>
+    <updated>2026-12-17T05:22:35.750Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://kmcnulty02.github.io/wtvr/index.html"/>
     <link rel="self" href="https://kmcnulty02.github.io/wtvr/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Somerville Preparing Large-Scale Flood Reduction Effort on Morrison Avenue and Nearby Streets]]></title>
+        <id>https://www.somervillema.gov/news/somerville-preparing-large-scale-flood-reduction-effort-morrison-avenue-and-nearby-streets</id>
+        <link href="https://www.somervillema.gov/news/somerville-preparing-large-scale-flood-reduction-effort-morrison-avenue-and-nearby-streets"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Morrison Avenue as well as nearby streets and sections of the Community Path are prone to flooding during storms. As part of the City’s effort to better manage stormwater and prepare for heavier, more frequent storms associated with climate change, the City’s Engineering Division is preparing to modernize the neighborhood’s sewer and stormwater infrastructure--increasing its capacity and significantly reducing flood risk.]]></summary>
+        <author>
+            <name>No</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Somerville Launches Social Housing Task Force to Explore New Models of Publicly Supported Affordable Housing]]></title>
+        <id>https://www.somervillema.gov/news/somerville-launches-social-housing-task-force-explore-new-models-publicly-supported-affordable</id>
+        <link href="https://www.somervillema.gov/news/somerville-launches-social-housing-task-force-explore-new-models-publicly-supported-affordable"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[As part of ongoing efforts to address the housing crisis, the City of Somerville has launched a Somerville Social Housing Task Force.
+Social Housing can refer to a range of publicly driven models that seek to create and preserve permanently affordable housing within a community. Social housing models typically include some level of community control or ownership and insulation from broader market forces.]]></summary>
+        <author>
+            <name>No</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Somerville Diamond Factory to Open "Tree Talk," a Group Exhibition on Trees and Ecological Memory]]></title>
         <id>https://www.somervillema.gov/news/somerville-diamond-factory-open-tree-talk-group-exhibition-trees-and-ecological-memory</id>
