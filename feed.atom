@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://kmcnulty02.github.io/wtvr/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T05:22:35.750Z</updated>
+    <updated>2026-12-18T04:48:56.400Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://kmcnulty02.github.io/wtvr/index.html"/>
     <link rel="self" href="https://kmcnulty02.github.io/wtvr/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[You’re Invited: Jan. 4 Midterm Ceremonies with Mayor Wilson’s ‘State of the City’ Address]]></title>
+        <id>https://www.somervillema.gov/news/youre-invited-jan-4-midterm-ceremonies-mayor-wilsons-state-city-address</id>
+        <link href="https://www.somervillema.gov/news/youre-invited-jan-4-midterm-ceremonies-mayor-wilsons-state-city-address"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Join the City of Somerville for its Mid-Term Ceremonies and Addresses featuring Mayor Jake Wilson, the City Council President-designate Lance Davis, and School Committee Chairperson-designate Emily Ackman.]]></summary>
+        <author>
+            <name>No</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Somerville's ArtFarm Takes Root with up to $6.4 Million in New Funding]]></title>
+        <id>https://www.somervillema.gov/news/somervilles-artfarm-takes-root-64-million-new-funding</id>
+        <link href="https://www.somervillema.gov/news/somervilles-artfarm-takes-root-64-million-new-funding"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In 2014, Somerville planted the seeds for a new kind of public park at a former industrial site. More than a decade later, ArtFarm is now ready to move forward with an influx of up to $6.4 million in funding. The City is now closer to realizing this unique new public space where the arts, urban agriculture, nature, and play will intertwine -- all above a massive underground infrastructure project the City has been building below it first.]]></summary>
+        <author>
+            <name>No</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Park Even this Season: Somerville Encouraged to Plan Ahead for Snowstorms]]></title>
+        <id>https://www.somervillema.gov/news/park-even-season-somerville-encouraged-plan-ahead-snowstorms</id>
+        <link href="https://www.somervillema.gov/news/park-even-season-somerville-encouraged-plan-ahead-snowstorms"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The City of Somerville is encouraging community members to get ready now for potential snowstorms by signing up for City Alerts and reviewing protocols for snow emergencies. Preparing now will help keep the community safe, as well as reduce your chance of being ticketed (or towed) for snow parking or shoveling violations.
+All information can also be found at somervillema.gov/snow.
+Alerts]]></summary>
+        <author>
+            <name>No</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mayor Jake Wilson Voluntarily Recognizes Somerville Workers United]]></title>
+        <id>https://www.somervillema.gov/news/mayor-jake-wilson-voluntarily-recognizes-somerville-workers-united</id>
+        <link href="https://www.somervillema.gov/news/mayor-jake-wilson-voluntarily-recognizes-somerville-workers-united"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Mayor Jake Wilson executed an agreement this week to voluntarily recognize Somerville Workers United (SWU), leading to the single largest expansion of union representation for Somerville City employees in decades. SWU will be the exclusive bargaining representative for designated currently non-union employees in a range of departments including Strategy and Development, Health and Human Services, Infrastructure and Asset Management, Arts & Culture, Inspectional Services, Operations, and Communications and Public Engagement.]]></summary>
+        <author>
+            <name>No</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Somerville Preparing Large-Scale Flood Reduction Effort on Morrison Avenue and Nearby Streets]]></title>
         <id>https://www.somervillema.gov/news/somerville-preparing-large-scale-flood-reduction-effort-morrison-avenue-and-nearby-streets</id>

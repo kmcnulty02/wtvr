@@ -6,6 +6,46 @@
       "siteUrl": "https://www.somervillema.gov/",
       "articles": [
         {
+          "id": "https://www.somervillema.gov/news/youre-invited-jan-4-midterm-ceremonies-mayor-wilsons-state-city-address",
+          "author": "No",
+          "description": "Join the City of Somerville for its Mid-Term Ceremonies and Addresses featuring Mayor Jake Wilson, the City Council President-designate Lance Davis, and School Committee Chairperson-designate Emily Ackman.",
+          "link": "https://www.somervillema.gov/news/youre-invited-jan-4-midterm-ceremonies-mayor-wilsons-state-city-address",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": 1551,
+          "title": "You’re Invited: Jan. 4 Midterm Ceremonies with Mayor Wilson’s ‘State of the City’ Address",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.somervillema.gov/news/somervilles-artfarm-takes-root-64-million-new-funding",
+          "author": "No",
+          "description": "In 2014, Somerville planted the seeds for a new kind of public park at a former industrial site. More than a decade later, ArtFarm is now ready to move forward with an influx of up to $6.4 million in funding. The City is now closer to realizing this unique new public space where the arts, urban agriculture, nature, and play will intertwine -- all above a massive underground infrastructure project the City has been building below it first.",
+          "link": "https://www.somervillema.gov/news/somervilles-artfarm-takes-root-64-million-new-funding",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": 2057,
+          "title": "Somerville's ArtFarm Takes Root with up to $6.4 Million in New Funding",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.somervillema.gov/news/park-even-season-somerville-encouraged-plan-ahead-snowstorms",
+          "author": "No",
+          "description": "The City of Somerville is encouraging community members to get ready now for potential snowstorms by signing up for City Alerts and reviewing protocols for snow emergencies. Preparing now will help keep the community safe, as well as reduce your chance of being ticketed (or towed) for snow parking or shoveling violations.\nAll information can also be found at somervillema.gov/snow.\nAlerts",
+          "link": "https://www.somervillema.gov/news/park-even-season-somerville-encouraged-plan-ahead-snowstorms",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": 2335,
+          "title": "Park Even this Season: Somerville Encouraged to Plan Ahead for Snowstorms",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.somervillema.gov/news/mayor-jake-wilson-voluntarily-recognizes-somerville-workers-united",
+          "author": "No",
+          "description": "Mayor Jake Wilson executed an agreement this week to voluntarily recognize Somerville Workers United (SWU), leading to the single largest expansion of union representation for Somerville City employees in decades. SWU will be the exclusive bargaining representative for designated currently non-union employees in a range of departments including Strategy and Development, Health and Human Services, Infrastructure and Asset Management, Arts & Culture, Inspectional Services, Operations, and Communications and Public Engagement.",
+          "link": "https://www.somervillema.gov/news/mayor-jake-wilson-voluntarily-recognizes-somerville-workers-united",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": 1677,
+          "title": "Mayor Jake Wilson Voluntarily Recognizes Somerville Workers United",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.somervillema.gov/news/somerville-preparing-large-scale-flood-reduction-effort-morrison-avenue-and-nearby-streets",
           "author": "No",
           "description": "Morrison Avenue as well as nearby streets and sections of the Community Path are prone to flooding during storms. As part of the City’s effort to better manage stormwater and prepare for heavier, more frequent storms associated with climate change, the City’s Engineering Division is preparing to modernize the neighborhood’s sewer and stormwater infrastructure--increasing its capacity and significantly reducing flood risk.",
