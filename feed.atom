@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://kmcnulty02.github.io/wtvr/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T06:12:09.140Z</updated>
+    <updated>2026-12-23T05:33:55.436Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://kmcnulty02.github.io/wtvr/index.html"/>
     <link rel="self" href="https://kmcnulty02.github.io/wtvr/feed.atom"/>
@@ -180,16 +180,6 @@ Meetings will be held:]]></summary>
         <link href="https://www.somervillema.gov/news/somerville-host-arts-community-gathering-dec-8"/>
         <updated>2026-11-24T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Community members are invited to attend an Arts Community Gathering on Tuesday, December 8, at Warehouse XI (11 Sanborn Ct.) from 6 to 8 p.m. Hosted by Mayor Jake Wilson and Somerville Arts & Culture, the event will reflect on arts efforts from the past year and share how the City is preparing for the future.]]></summary>
-        <author>
-            <name>No</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn About Financial Assistance for Home Heating Costs This Winter]]></title>
-        <id>https://www.somervillema.gov/news/learn-about-financial-assistance-home-heating-costs-winter-0</id>
-        <link href="https://www.somervillema.gov/news/learn-about-financial-assistance-home-heating-costs-winter-0"/>
-        <updated>2026-11-23T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Help to cover heating bills is available to eligible low- and middle-income households. To assist applicants, the City is holding an information and registration event for the Home Energy Assistance Program (HEAP), which can provide financial assistance for home heating costs this winter to eligible low-income households.]]></summary>
         <author>
             <name>No</name>
         </author>
