@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://kmcnulty02.github.io/wtvr/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T05:33:55.436Z</updated>
+    <updated>2026-12-24T05:38:15.174Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://kmcnulty02.github.io/wtvr/index.html"/>
     <link rel="self" href="https://kmcnulty02.github.io/wtvr/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Somerville Police Make Arrest After Officer is Dragged by Vehicle]]></title>
+        <id>https://www.somervillema.gov/news/somerville-police-make-arrest-after-officer-dragged-vehicle</id>
+        <link href="https://www.somervillema.gov/news/somerville-police-make-arrest-after-officer-dragged-vehicle"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Somerville Police Department has arrested a man on multiple charges as well as an active arrest warrant after an Officer was dragged by a vehicle. On December 17, a Somerville Police Sergeant was conducting traffic enforcement near the intersection of Broadway and Lombardi Way as part of an ongoing traffic safety grant. At approximately 5:55 p.m., the Sergeant observed a vehicle enter a crosswalk and stop short. A silver sedan was behind that vehicle, and the driver honked his horn for such a period of time that he created loud and objectionable noise.]]></summary>
+        <author>
+            <name>No</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Join the Somerville Urban Forestry Committee]]></title>
         <id>https://www.somervillema.gov/news/join-somerville-urban-forestry-committee-0</id>
@@ -148,38 +158,6 @@ Throughout December, Nibble Kitchen is hosting four hands-on classes celebrating
         <updated>2026-11-25T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Community members are invited to attend a free “Until Help Arrives” workshop with Somerville Emergency Management on Wednesday, December 9, from 5:30 to 8:30 p.m. at the Central Library auditorium (79 Highland Ave.).
 You don’t need to be a medical professional to help someone in an emergency. Sometimes, knowing who to call and what to do in the first few minutes can make an important difference. Until Help Arrives is designed to prepare people without professional medical training to take lifesaving action during the critical minutes before first responders arrive.]]></summary>
-        <author>
-            <name>No</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nomination Papers Now Available for Somerville Special Election]]></title>
-        <id>https://www.somervillema.gov/news/nomination-papers-now-available-somerville-special-election</id>
-        <link href="https://www.somervillema.gov/news/nomination-papers-now-available-somerville-special-election"/>
-        <updated>2026-11-24T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[In early 2027, the City of Somerville will hold a special municipal election for Ward Councilor positions in Wards 2 and 3, and nomination papers are now available for pickup at City Hall (93 Highland Ave.) until Monday, December 7 at 5 p.m.
-To get on the ballot, candidates must obtain at least 50 signatures from residents in their ward and return them to the Elections Department by 5 p.m. on Wednesday, December 9th.]]></summary>
-        <author>
-            <name>No</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Somerville Seeks to Designate East Somerville as a Cultural District]]></title>
-        <id>https://www.somervillema.gov/news/somerville-seeks-designate-east-somerville-cultural-district</id>
-        <link href="https://www.somervillema.gov/news/somerville-seeks-designate-east-somerville-cultural-district"/>
-        <updated>2026-11-24T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The City and East Somerville Main Streets are kicking off the application process to designate East Broadway as a state-recognized Cultural District to celebrate the diversity, creativity, and cultural identity of East Somerville. Residents, local artists, and East Somerville businesses can learn about the process and give feedback at an upcoming community meeting.
-Meetings will be held:]]></summary>
-        <author>
-            <name>No</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Somerville to Host Arts Community Gathering Dec. 8]]></title>
-        <id>https://www.somervillema.gov/news/somerville-host-arts-community-gathering-dec-8</id>
-        <link href="https://www.somervillema.gov/news/somerville-host-arts-community-gathering-dec-8"/>
-        <updated>2026-11-24T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Community members are invited to attend an Arts Community Gathering on Tuesday, December 8, at Warehouse XI (11 Sanborn Ct.) from 6 to 8 p.m. Hosted by Mayor Jake Wilson and Somerville Arts & Culture, the event will reflect on arts efforts from the past year and share how the City is preparing for the future.]]></summary>
         <author>
             <name>No</name>
         </author>
