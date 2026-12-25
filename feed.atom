@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://kmcnulty02.github.io/wtvr/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-24T05:38:15.174Z</updated>
+    <updated>2026-12-25T05:26:25.859Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://kmcnulty02.github.io/wtvr/index.html"/>
     <link rel="self" href="https://kmcnulty02.github.io/wtvr/feed.atom"/>
@@ -147,17 +147,6 @@ Curated by Susan Berstler, Tree Talk is a group exhibition that turns its focus 
         <updated>2026-11-30T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Looking to spice up your holiday plans? Take your taste buds on a trip around the world this December with Nibble Kitchen's Holiday Cooking Class Series at Bow Market.
 Throughout December, Nibble Kitchen is hosting four hands-on classes celebrating the flavors, traditions, and stories behind dishes from around the world. Led by Nibble's chef-partners and local culinary artists, each class offers an opportunity to learn new recipes, explore different cultures, and connect with the people and traditions behind the food.]]></summary>
-        <author>
-            <name>No</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn How to Help in Emergencies at Somerville's “Until Help Arrives” Training on December 9]]></title>
-        <id>https://www.somervillema.gov/news/learn-how-help-emergencies-somervilles-until-help-arrives-training-december-9</id>
-        <link href="https://www.somervillema.gov/news/learn-how-help-emergencies-somervilles-until-help-arrives-training-december-9"/>
-        <updated>2026-11-25T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Community members are invited to attend a free “Until Help Arrives” workshop with Somerville Emergency Management on Wednesday, December 9, from 5:30 to 8:30 p.m. at the Central Library auditorium (79 Highland Ave.).
-You don’t need to be a medical professional to help someone in an emergency. Sometimes, knowing who to call and what to do in the first few minutes can make an important difference. Until Help Arrives is designed to prepare people without professional medical training to take lifesaving action during the critical minutes before first responders arrive.]]></summary>
         <author>
             <name>No</name>
         </author>
